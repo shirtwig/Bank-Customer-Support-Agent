@@ -2,6 +2,13 @@
 
 A smart, service-oriented end-to-end artificial intelligence system for classifying and handling bank customer complaints. The project demonstrates a complete and professional development process—ranging from data research and balancing, through training a deep neural network for intent recognition, to integrating a Large Language Model (LLM) for generating personalized responses.
 
+## System Architecture & n8n Workflow
+
+The system analyzes and handles customer inquiries through an automated visual workflow. The diagram below illustrates the n8n architecture, incorporating webhook triggers, memory management, LLM integration, and dedicated data-retrieval tools:
+
+![n8n AI Agent Workflow](assets/WORKFlew.png)
+
+
 ##  System Workflow
 
 The system analyzes and handles customer inquiries through the following stages:
