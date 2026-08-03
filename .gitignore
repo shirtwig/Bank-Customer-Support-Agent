@@ -1,0 +1,6 @@
+.env
+model_files/model.safetensors
+__pycache__/
+*.log
+.ipynb_checkpoints/
+.DS_Store
