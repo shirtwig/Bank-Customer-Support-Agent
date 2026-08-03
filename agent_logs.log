@@ -1,0 +1,41 @@
+2026-06-16 15:09:45,684 - INFO - --- Starting new agent workflow ---
+2026-06-16 15:09:46,103 - INFO - Classification successful: Input='I need to discuss the interest rates for my home mortgage renewal.' | Detected Category='Mortgage'
+2026-06-16 15:09:46,109 - INFO - Policy Lookup successful: Category='Mortgage' | Policy='For mortgage issues: Please schedule an appointment with a dedicated mortgage advisor at your branch to discuss your options.'
+2026-06-16 15:09:46,109 - INFO - Calling LLM to draft response...
+2026-06-16 15:09:53,141 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-16 15:09:53,150 - INFO - LLM response generated successfully.
+2026-06-16 15:09:53,151 - INFO - --- Workflow completed successfully ---
+2026-06-16 15:21:21,796 - INFO - --- Starting new agent workflow ---
+2026-06-16 15:21:21,878 - INFO - Classification successful: Input='I need to discuss the interest rates for my home mortgage renewal.' | Detected Category='Mortgage'
+2026-06-16 15:21:21,879 - INFO - Policy Lookup successful: Category='Mortgage' | Policy='For mortgage issues: Please schedule an appointment with a dedicated mortgage advisor at your branch to discuss your options.'
+2026-06-16 15:21:21,879 - INFO - Calling LLM to draft response...
+2026-06-16 15:21:26,099 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-16 15:21:26,104 - INFO - LLM response generated successfully.
+2026-06-16 15:21:26,104 - INFO - --- Workflow completed successfully ---
+2026-06-17 12:58:38,950 - INFO - --- Starting new agent workflow ---
+2026-06-17 12:58:39,243 - INFO - Classification successful: Input='I need to discuss the interest rates for my home mortgage renewal.' | Detected Category='Mortgage'
+2026-06-17 12:58:39,245 - INFO - Policy Lookup successful: Category='Mortgage' | Policy='For mortgage issues: Please schedule an appointment with a dedicated mortgage advisor at your branch to discuss your options.'
+2026-06-17 12:58:39,246 - INFO - Calling LLM to draft response...
+2026-06-17 12:58:44,028 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-17 12:58:44,073 - INFO - LLM response generated successfully.
+2026-06-17 12:58:44,073 - INFO - --- Workflow completed successfully ---
+2026-07-08 13:35:10,663 - INFO - --- Starting new agent workflow ---
+2026-07-08 13:35:10,768 - INFO - Classification successful: Input='I need to discuss the interest rates for my home mortgage renewal.' | Detected Category='Mortgage'
+2026-07-08 13:35:10,770 - INFO - Policy Lookup successful: Category='Mortgage' | Policy='For mortgage issues: Please schedule an appointment with a dedicated mortgage advisor at your branch to discuss your options.'
+2026-07-08 13:35:10,770 - INFO - Calling LLM to draft response...
+2026-07-08 13:35:11,173 - INFO - Retrying request to /chat/completions in 0.395467 seconds
+2026-07-08 13:35:11,570 - INFO - Retrying request to /chat/completions in 0.757254 seconds
+2026-07-08 13:38:27,722 - INFO - --- Starting new agent workflow ---
+2026-07-08 13:38:27,768 - INFO - Classification successful: Input='I need to discuss the interest rates for my home mortgage renewal.' | Detected Category='Mortgage'
+2026-07-08 13:38:27,768 - INFO - Policy Lookup successful: Category='Mortgage' | Policy='For mortgage issues: Please schedule an appointment with a dedicated mortgage advisor at your branch to discuss your options.'
+2026-07-08 13:38:27,769 - INFO - Calling LLM to draft response...
+2026-07-08 13:38:33,009 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:38:33,013 - INFO - LLM response generated successfully.
+2026-07-08 13:38:33,014 - INFO - --- Workflow completed successfully ---
+2026-07-08 13:38:58,613 - INFO - --- Starting new agent workflow ---
+2026-07-08 13:38:58,657 - INFO - Classification successful: Input='I need to discuss the interest rates for my home mortgage renewal.' | Detected Category='Mortgage'
+2026-07-08 13:38:58,657 - INFO - Policy Lookup successful: Category='Mortgage' | Policy='For mortgage issues: Please schedule an appointment with a dedicated mortgage advisor at your branch to discuss your options.'
+2026-07-08 13:38:58,657 - INFO - Calling LLM to draft response...
+2026-07-08 13:39:01,366 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-07-08 13:39:01,377 - INFO - LLM response generated successfully.
+2026-07-08 13:39:01,377 - INFO - --- Workflow completed successfully ---
