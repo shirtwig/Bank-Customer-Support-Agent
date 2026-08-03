@@ -99,3 +99,7 @@ API_KEY=your_api_key_here
 You can test the file functionality by calling the `run_agent(message="Enter customer inquiry here")` function at the end of the script.
 
 4. The complete system audit trail will be written and updated in real-time in the `agent_logs.log` file.
+
+### Model Weights Notice
+Due to file size limits on GitHub, the model weights file (`model_files/model.safetensors`) is not included in this repository. 
+Please download/place the model weights file into the `model_files/` directory before running the agent.
